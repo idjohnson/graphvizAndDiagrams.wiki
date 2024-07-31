@@ -1,1 +1,7 @@
-Welcome to the graphvizAndDiagrams wiki!
+# System Status
+
+## All Systems Operational
+
+## Recent Alerts
+
+- none
